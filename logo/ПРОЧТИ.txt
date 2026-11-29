@@ -1,0 +1,4 @@
+﻿Положите сюда файл логотипа (PNG, JPG или ICO) и перезапустите программу.
+Лучше всего квадратный PNG на прозрачном фоне, от 256x256.
+Drop your logo here (PNG, JPG or ICO) and restart the program.
+把公司标志放在这里 (PNG, JPG, ICO)，然后重启程序。

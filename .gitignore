@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+build/
+dist/
+*.spec
+# локальные данные и настройки: не публиковать
+config.json
+data/
+backup/
+logo/*
+!logo/.gitkeep
+*.xlsx
+*.db
+*.log
+*.spl
+probe_*_report.txt
